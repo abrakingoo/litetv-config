@@ -1,0 +1,13 @@
+{
+  "oneflex_api": "https://db.1flex.org/api/sports/streams",
+  "oneflex_site": "https://www.1flex.org",
+  "buff_site": "https://buffsports.sk",
+  "se_cdn": "https://cdn.strm-api.org",
+  "se_us_domain": "redirectus.net",
+  "se_ref": "gostreameast.one",
+  "se_site": "https://gostreameast.one",
+  "se_build": "20260917a",
+  "livetv_site": "https://livetv.sx",
+  "sportsurge_site": "https://isportsurge.ws",
+  "footybite_site": "https://footybitel.is"
+}
