@@ -12,7 +12,11 @@
     {"name": "multiembed.mov"},
     {"name": "vidfast.vc"}
   ],
-  "homeRows": ["tm", "ts", "nc", "pm", "ps", "bw", "tt", "kd", "an"],
+  "homeRows": [
+    "tm", "ts", "nc", "pm", "ps", "bw", "tt", "kd", "an",
+    {"id": "ng", "title": "Nollywood", "path": "/discover/movie", "type": "movie",
+     "query": {"with_origin_country": "NG", "sort_by": "popularity.desc"}}
+  ],
   "servicesAfter": "nc",
   "services": [
     {"name": "Netflix", "network": 213},
