@@ -1,0 +1,26 @@
+{
+  "_note": "LiteTV app config. Every key below overrides the app's built-in value, including built-ins added in later releases (a new built-in server or row is not used until listed here). Delete a key to go back to the built-in value. Re-sign after every edit: scripts/sign-config.sh app.json (LiteTV repo). Format: docs/remote-config.md.",
+  "servers": [
+    {"name": "vidy.st"},
+    {"name": "vidfast.pro"},
+    {"name": "hollymoviehd.cc"},
+    {"name": "vixsrc.to"},
+    {"name": "cinesrc.st"},
+    {"name": "vidlink.pro"},
+    {"name": "vidsrc.cc"},
+    {"name": "embed.su"},
+    {"name": "multiembed.mov"},
+    {"name": "vidfast.vc"}
+  ],
+  "homeRows": ["tm", "ts", "nc", "pm", "ps", "bw", "tt", "kd", "an"],
+  "servicesAfter": "nc",
+  "services": [
+    {"name": "Netflix", "network": 213},
+    {"name": "Prime Video", "network": 1024},
+    {"name": "Disney+", "network": 2739},
+    {"name": "Apple TV+", "network": 2552},
+    {"name": "HBO", "network": 49},
+    {"name": "Hulu", "network": 453}
+  ],
+  "scripts": {}
+}
