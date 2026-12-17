@@ -1,0 +1,313 @@
+{
+ "generated": "2026-12-17",
+ "movies": [
+  {
+   "id": 1003596,
+   "title": "Avengers: Doomsday",
+   "original_title": "Avengers: Doomsday",
+   "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+   "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "vote_average": 6.8,
+   "release_date": "2026-12-16",
+   "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+   "genre_ids": [
+    878,
+    28,
+    12
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 1170608,
+   "title": "Dune: Part Three",
+   "original_title": "Dune: Part Three",
+   "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "vote_average": 7.105,
+   "release_date": "2026-12-15",
+   "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "genre_ids": [
+    878,
+    12
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "original_title": "Spider-Man: Brand New Day",
+   "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+   "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+   "vote_average": 8.417,
+   "release_date": "2026-07-29",
+   "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+   "genre_ids": [
+    878,
+    28,
+    12
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 1515392,
+   "title": "Bad Day",
+   "original_title": "Bad Day",
+   "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+   "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+   "vote_average": 6.1,
+   "release_date": "2026-12-11",
+   "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+   "genre_ids": [
+    35
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 1623160,
+   "title": "Proxies",
+   "original_title": "En nombre de otro",
+   "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+   "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+   "vote_average": 7.9,
+   "release_date": "2026-12-11",
+   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+   "genre_ids": [
+    9648,
+    53,
+    80
+   ],
+   "original_language": "es"
+  },
+  {
+   "id": 1286656,
+   "title": "I Play Rocky",
+   "original_title": "I Play Rocky",
+   "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+   "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "vote_average": 8.218,
+   "release_date": "2026-11-06",
+   "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+   "genre_ids": [
+    18,
+    36
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 1870711,
+   "title": "Avengers: Doomsday World Premiere",
+   "original_title": "Avengers: Doomsday World Premiere",
+   "poster_path": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+   "backdrop_path": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+   "vote_average": 5.688,
+   "release_date": "2026-12-14",
+   "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+   "genre_ids": [
+    99
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 1400940,
+   "title": "Clayface",
+   "original_title": "Clayface",
+   "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+   "vote_average": 7.72,
+   "release_date": "2026-10-19",
+   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+   "genre_ids": [
+    27,
+    53,
+    878
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 791523,
+   "title": "Wildwood",
+   "original_title": "Wildwood",
+   "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+   "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "vote_average": 8.287,
+   "release_date": "2026-10-22",
+   "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+   "genre_ids": [
+    16,
+    14,
+    12
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 1368337,
+   "title": "The Odyssey",
+   "original_title": "The Odyssey",
+   "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+   "vote_average": 8.0,
+   "release_date": "2026-07-15",
+   "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "genre_ids": [
+    12,
+    28,
+    14
+   ],
+   "original_language": "en"
+  }
+ ],
+ "series": [
+  {
+   "id": 337372,
+   "name": "Eshref Tek",
+   "original_name": "Eşref Tek",
+   "poster_path": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "backdrop_path": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+   "vote_average": 8.9,
+   "first_air_date": "2026-12-15",
+   "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+   "genre_ids": [
+    18
+   ],
+   "original_language": "tr"
+  },
+  {
+   "id": 256726,
+   "name": "Tantara",
+   "original_name": "천천히 강렬하게",
+   "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+   "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+   "vote_average": 7.8,
+   "first_air_date": "2026-12-11",
+   "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+   "genre_ids": [
+    18
+   ],
+   "original_language": "ko"
+  },
+  {
+   "id": 64840,
+   "name": "Signal",
+   "original_name": "시그널",
+   "poster_path": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+   "backdrop_path": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "vote_average": 8.1,
+   "first_air_date": "2016-01-22",
+   "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+   "genre_ids": [
+    80,
+    9648,
+    10765,
+    18
+   ],
+   "original_language": "ko"
+  },
+  {
+   "id": 259909,
+   "name": "Dexter: Resurrection",
+   "original_name": "Dexter: Resurrection",
+   "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "backdrop_path": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "vote_average": 8.546,
+   "first_air_date": "2025-07-13",
+   "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+   "genre_ids": [
+    80,
+    18,
+    9648
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 153312,
+   "name": "Tulsa King",
+   "original_name": "Tulsa King",
+   "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "vote_average": 8.317,
+   "first_air_date": "2022-11-13",
+   "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "genre_ids": [
+    80,
+    18,
+    35
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 103540,
+   "name": "Percy Jackson and the Olympians",
+   "original_name": "Percy Jackson and the Olympians",
+   "poster_path": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+   "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+   "vote_average": 7.281,
+   "first_air_date": "2023-12-19",
+   "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+   "genre_ids": [
+    10759,
+    10765,
+    18,
+    10751
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 250670,
+   "name": "Maxton Hall – The World Between Us",
+   "original_name": "Maxton Hall – Die Welt zwischen uns",
+   "poster_path": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+   "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+   "vote_average": 8.3,
+   "first_air_date": "2024-05-09",
+   "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+   "genre_ids": [
+    18
+   ],
+   "original_language": "de"
+  },
+  {
+   "id": 310818,
+   "name": "Yunchu's Vengeance",
+   "original_name": "云初令",
+   "poster_path": "/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
+   "backdrop_path": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+   "vote_average": 7.6,
+   "first_air_date": "2026-12-09",
+   "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
+   "genre_ids": [
+    18
+   ],
+   "original_language": "zh"
+  },
+  {
+   "id": 289729,
+   "name": "Unaccustomed Earth",
+   "original_name": "Unaccustomed Earth",
+   "poster_path": "/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+   "backdrop_path": "/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg",
+   "vote_average": 0.0,
+   "first_air_date": "2026-12-17",
+   "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+   "genre_ids": [
+    18
+   ],
+   "original_language": "en"
+  },
+  {
+   "id": 107113,
+   "name": "Only Murders in the Building",
+   "original_name": "Only Murders in the Building",
+   "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "backdrop_path": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "vote_average": 8.4,
+   "first_air_date": "2021-08-31",
+   "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "genre_ids": [
+    35,
+    9648,
+    80
+   ],
+   "original_language": "en"
+  }
+ ]
+}

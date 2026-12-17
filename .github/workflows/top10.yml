@@ -1,0 +1,39 @@
+# Rebuilds top10.json (LiteTV's Top 10 rows) every Monday, and whenever overrides.json changes.
+# Needs the repository secret TMDB_KEY (a TMDB v3 API key or v4 read-access token).
+name: Top 10
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  push:
+    branches: [main]
+    paths: [overrides.json, scripts/top10.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: top10
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build top10.json
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: python3 scripts/top10.py top10.json
+      - name: Commit if changed
+        run: |
+          git add top10.json
+          if git diff --cached --quiet; then
+            echo "top10.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Top 10: week of $(date -u +%F)"
+          git push
