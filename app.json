@@ -16,6 +16,9 @@
     "tm", "ts", "nc", "pm", "ps", "bw", "tt", "kd", "an",
     {"id": "doc", "title": "Documentaries", "path": "/discover/movie", "type": "movie",
      "query": {"with_genres": "99", "sort_by": "popularity.desc", "vote_count.gte": "50"}},
+    {"id": "wl", "title": "Wildlife", "path": "/discover/tv", "type": "tv",
+     "query": {"with_genres": "99", "with_keywords": "221355|9902|305903|240494|324404|11338|386052",
+               "sort_by": "popularity.desc", "vote_count.gte": "10"}},
     {"id": "ng", "title": "Nollywood", "path": "/discover/movie", "type": "movie",
      "query": {"with_origin_country": "NG", "sort_by": "popularity.desc"}}
   ],
