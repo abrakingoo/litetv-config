@@ -14,6 +14,8 @@
   ],
   "homeRows": [
     "tm", "ts", "nc", "pm", "ps", "bw", "tt", "kd", "an",
+    {"id": "doc", "title": "Documentaries", "path": "/discover/movie", "type": "movie",
+     "query": {"with_genres": "99", "sort_by": "popularity.desc", "vote_count.gte": "50"}},
     {"id": "ng", "title": "Nollywood", "path": "/discover/movie", "type": "movie",
      "query": {"with_origin_country": "NG", "sort_by": "popularity.desc"}}
   ],
