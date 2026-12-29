@@ -3,6 +3,7 @@
   "servers": [
     {"name": "vidy.st"},
     {"name": "vidfast.pro"},
+    {"name": "vidnest.fun", "movie": "https://vidnest.fun/movie/{id}", "episode": "https://vidnest.fun/tv/{id}/{season}/{episode}"},
     {"name": "hollymoviehd.cc"},
     {"name": "vixsrc.to"},
     {"name": "cinesrc.st"},
