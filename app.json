@@ -3,15 +3,13 @@
   "servers": [
     {"name": "vidy.st"},
     {"name": "vidfast.pro"},
-    {"name": "vidnest.fun", "movie": "https://vidnest.fun/movie/{id}", "episode": "https://vidnest.fun/tv/{id}/{season}/{episode}"},
-    {"name": "multiembed.mov"},
+    {"name": "vidnest.fun", "movie": "https://vidnest.org/movie/{id}", "episode": "https://vidnest.org/tv/{id}/{season}/{episode}"},
     {"name": "hollymoviehd.cc"},
     {"name": "vixsrc.to"},
     {"name": "cinesrc.st"},
     {"name": "vidlink.pro"},
-    {"name": "vidsrc.cc"},
-    {"name": "embed.su"},
-    {"name": "vidfast.vc"}
+    {"name": "vidfast.vc"},
+    {"name": "multiembed.mov"}
   ],
   "homeRows": [
     "tm", "ts", "nc", "pm", "ps", "bw", "tt", "kd", "an",
